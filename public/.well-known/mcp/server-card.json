@@ -1,0 +1,23 @@
+{
+  "schema": "https://modelcontextprotocol.io/schemas/server-card/2025-11-25",
+  "name": "taikoguard-mcp",
+  "title": "TaikoGuard-MCP — Taiko Based-Rollup & Preconfirmation Static Security Analyzer",
+  "version": "1.0.0",
+  "license": "MIT",
+  "ecosystem": "taiko",
+  "endpoint": "https://taikoguard-mcp.pages.dev/mcp",
+  "healthEndpoint": "https://taikoguard-mcp.pages.dev/health",
+  "repository": "https://github.com/duongynhi000006-tech/taikoguard-mcp",
+  "protocolVersion": "2025-03-26",
+  "rulesCount": 16,
+  "tools": [
+    "audit_taiko_contract",
+    "generate_taiko_sarif",
+    "list_taikoguard_rules"
+  ],
+  "privacy": {
+    "outboundNetworkCalls": 0,
+    "codeRetention": "none",
+    "zeroSecrets": true
+  }
+}

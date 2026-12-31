@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TaikoGuard-MCP — Taiko Based-Rollup &amp; Preconfirmation Static Security Analyzer</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <h1>TaikoGuard-MCP v1.0.0</h1>
+  <p class="lead">Zero-dependency MIT static security analyzer, OASIS SARIF 2.1.0 CI linter, and Streamable-HTTP MCP server built strictly for Taiko Based-Rollup smart contracts, SignalService bridges, and preconfirmation-safe dApps.</p>
+  <section class="card">
+    <h2>Live Taiko-Only Endpoints</h2>
+    <ul>
+      <li><strong>Health:</strong> <code>GET https://taikoguard-mcp.pages.dev/health</code></li>
+      <li><strong>Server Card:</strong> <code>GET https://taikoguard-mcp.pages.dev/.well-known/mcp/server-card.json</code></li>
+      <li><strong>MCP JSON-RPC 2.0:</strong> <code>POST https://taikoguard-mcp.pages.dev/mcp</code> (<code>audit_taiko_contract</code>, <code>generate_taiko_sarif</code>, <code>list_taikoguard_rules</code>)</li>
+      <li><strong>Public MIT Repository:</strong> <code>https://github.com/duongynhi000006-tech/taikoguard-mcp</code></li>
+    </ul>
+  </section>
+  <section class="card">
+    <h2>16 Taiko Based-Rollup &amp; Preconfirmation Detectors (TK-01..TK-16)</h2>
+    <p>Covers unverified <code>ISignalService.verifySignalReceived</code> cross-chain claims, missing <code>onlyFromNamed</code> bridge caller checks, spoofable <code>IBridge.Context</code> <code>srcChainId</code>/<code>srcOwner</code>, missing <code>onMessageRecalled</code> refund handlers, preconfirmation-unsafe <code>block.prevrandao</code>, unrestricted <code>GOLDEN_TOUCH_ADDRESS</code> anchor entrypoints, hardcoded L1 12-second assumptions, UUPS upgrade/initializer flaws, CEI reentrancy, and unbounded bridge <code>gasLimit</code>. Zero external dependencies, zero outbound network calls, zero user code retention.</p>
+  </section>
+</main>
+</body>
+</html>

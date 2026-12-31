@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.duongynhi000006-tech/taikoguard-mcp",
+  "description": "Zero-dependency Taiko Based-Rollup & Preconfirmation Solidity static security analyzer, SARIF 2.1.0 linter, and MCP server.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/duongynhi000006-tech/taikoguard-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://taikoguard-mcp.pages.dev/mcp"
+    }
+  ]
+}
